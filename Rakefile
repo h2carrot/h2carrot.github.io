@@ -40,8 +40,6 @@ end
 # Usage: rake advcal title="title" day=1
 desc "新しいアドベントカレンダー記事を追加する ex) rake advcal title=\"title\" day=1"
 task :advcal do
-  calendar_url = "https://qiita.com/advent-calendar/2025/kcscarrot"
-
   day = ENV['day'].to_i
 
   unless day.between?(1, 25)
@@ -49,7 +47,9 @@ task :advcal do
   end
 
   published_at = Time.now.strftime("%Y-12-#{day.to_s.rjust(2, "0")}")
-  Time.parse(published_at)
+  year, month, date = published_at.split('-')
+
+  calendar_url = "https://qiita.com/advent-calendar/#{year}/kcscarrot"
 
   title = (ENV["title"] || "new").downcase.gsub(" ", "_")
 
@@ -69,21 +69,21 @@ task :advcal do
       title: #{title}
       published_at: #{published_at}
       author: YOURNAME
-      permalink: /#{published_at[0,4]}/#{published_at[5,2]}/#{published_at[8,2]}-#{title}
+      permalink: /#{year}/#{month}/#{date}-#{title}
       categories: [tech, travel, cooking]
       tags: [アドベントカレンダー]
-      image: /assets/images/advent_calendar_2025.jpg
+      image: /assets/images/advent_calendar_#{year}.jpg
       ---
 
       こんにちは、[YOURGROUP]の[YOURNAME]です。
 
-      この記事は、[ケーシーエスキャロット Advent Calendar #{Time.now.strftime("%Y")}](#{calendar_url})の#{day}日目の記事です。
+      この記事は、[ケーシーエスキャロット Advent Calendar #{year}](#{calendar_url})の#{day}日目の記事です。
 
       [ここに記事本文を書く]
 
       :christmas_tree: :santa: :christmas_tree: :santa: :christmas_tree:
 
-      ケーシーエスキャロット Advent Calendar #{Time.now.strftime("%Y")} の他の記事は[アドベントカレンダーのページ](#{calendar_url})からアクセスすることができます。
+      ケーシーエスキャロット Advent Calendar #{year} の他の記事は[アドベントカレンダーのページ](#{calendar_url})からアクセスすることができます。
 
       他の記事もぜひ楽しんでください！
     EOS

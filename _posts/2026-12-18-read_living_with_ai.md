@@ -1,14 +1,17 @@
 ---
 layout: post
 title: AI時代の向き合い方を『AIと生きる』から考える
-published_at: 2026-10-29
+published_at: 2026-12-18
 author: kitamurasaya141011
-permalink: /2026/10/29-read_living_with_ai
+permalink: /2026/12/18-read_living_with_ai
 categories: [tech]
 tags: [AI]
+image: /assets/images/advent_calendar_2026.jpg
 ---
 
 こんにちは、H2開発グループの北村です。
+
+この記事は、[ケーシーエスキャロット Advent Calendar 2026](https://qiita.com/advent-calendar/2026/kcscarrot){:target="_blank"} の18日目の記事です。
 
 昨今のAI事情は目まぐるしく変化しており、受ける恩恵が増えた半面、AI関連のトラブルを耳にすることも多くなっているのではないでしょうか。
 今回私は、AIについて考えたいと思い、オススメされた『AIと生きる』（結城浩著）を読んでみました。その内容を踏まえて、実際に手元でChatGPTを動かしながらAIとの向き合い方について語っていこうと思います。
@@ -174,3 +177,9 @@ AIは日々進歩し、いつかは人間を超えるかもしれない。それ
 ぜひ、次にAIを使用する時は何を選択するか考えながら進めて欲しいです。取捨選択は難しいですが、癖をつけておくことがいずれ役に立つと思っています。
 
 また、今回は少ししか触れませんでしたが、テトラの恋愛は最後まで書されており、結末が気になった方はぜひ買って読んでみて頂きたいです。
+
+:christmas_tree: :santa: :christmas_tree: :santa: :christmas_tree:
+
+ケーシーエスキャロット Advent Calendar 2026 の他の記事は[アドベントカレンダーのページ](https://qiita.com/advent-calendar/2026/kcscarrot){:target="_blank"}からアクセスすることができます。
+
+他の記事もぜひ楽しんでください！

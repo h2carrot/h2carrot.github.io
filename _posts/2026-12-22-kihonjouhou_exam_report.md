@@ -6,9 +6,14 @@ author: taguchihonoka
 permalink: /2026/12/22-kihonjouhou_exam_report
 categories: [Tech, Certification] 
 tags: [基本情報技術者]
+image: /assets/images/advent_calendar_2026.jpg
 ---
 
+
 こんにちは、H2開発グループの田口です。
+
+この記事は、[ケーシーエスキャロット Advent Calendar 2026](https://qiita.com/advent-calendar/2026/kcscarrot){:target="_blank"} の22日目の記事です。
+
 入社してもうすぐ2年が経とうとしているところで、基本情報技術者試験を受けてきたので、勉強の様子などをお話ししようと思います。
 
 私自身、ITについてはほとんどわからない状態で入社しました。私と同じように未経験で入社された方や、働き始めて日が浅い若手の方の参考になれば嬉しいです。
@@ -48,4 +53,10 @@ tags: [基本情報技術者]
 今回のように長期間勉強することにより、勉強を習慣化できたような気がします。現在はRuby Silverの勉強を進めています。来年あたりに合格したいので、ここに宣言しておきます。(;'∀')
 
 最後まで読んでいただきありがとうございました！
+
+:christmas_tree: :santa: :christmas_tree: :santa: :christmas_tree:
+
+ケーシーエスキャロット Advent Calendar 2026 の他の記事は[アドベントカレンダーのページ](https://qiita.com/advent-calendar/2026/kcscarrot){:target="_blank"}からアクセスすることができます。
+
+他の記事もぜひ楽しんでください！
 

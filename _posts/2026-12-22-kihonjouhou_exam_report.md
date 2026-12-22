@@ -1,9 +1,9 @@
 ---
 layout: post
 title: 基本情報技術者試験の勉強記録
-published_at: 2026-12-04
+published_at: 2026-12-22
 author: taguchihonoka
-permalink: /2026/12/04-kihonjouhou_exam_report
+permalink: /2026/12/22-kihonjouhou_exam_report
 categories: [Tech, Certification] 
 tags: [基本情報技術者]
 ---
